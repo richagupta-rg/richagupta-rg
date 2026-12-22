@@ -1,5 +1,5 @@
 
-# welcome to the richa situation.
+# decoding the richa algorithm.
 
 > a collection of ambitious ideas, experimental code, and occasionally successful debugging sessions.
 
